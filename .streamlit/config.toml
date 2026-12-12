@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#235E57"
+backgroundColor = "#FAF9F4"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E3636"
+borderColor = "#D7DCD3"
+showWidgetBorder = true
+baseRadius = "0.35rem"
+baseFontSize = 16
+dataframeHeaderBackgroundColor = "#EDF1E9"

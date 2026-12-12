@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 190" fill="none">
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset="0.26" stop-color="white"/>
+    </linearGradient>
+    <mask id="edge"><rect width="720" height="190" fill="url(#fade)"/></mask>
+  </defs>
+  <g mask="url(#edge)">
+  <path d="M0 105 C170 165, 222 -110, 397 66 S570 135, 740 35" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 109 C170 159, 222 -100, 397 70 S570 126, 740 41" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 113 C170 153, 222 -90, 397 74 S570 117, 740 47" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 117 C170 147, 222 -80, 397 78 S570 108, 740 53" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 121 C170 141, 222 -70, 397 82 S570 99, 740 59" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 125 C170 135, 222 -60, 397 86 S570 90, 740 65" stroke="#efc884" stroke-width="1" opacity=".72"/>
+  <path d="M0 129 C170 129, 222 -50, 397 90 S570 81, 740 71" stroke="#efc884" stroke-width="1" opacity=".72"/>
+  <path d="M0 133 C170 123, 222 -40, 397 94 S570 72, 740 77" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 137 C170 117, 222 -30, 397 98 S570 63, 740 83" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 141 C170 111, 222 -20, 397 102 S570 54, 740 89" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 145 C170 105, 222 -10, 397 106 S570 45, 740 95" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 149 C170 99, 222 0, 397 110 S570 36, 740 101" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 153 C170 93, 222 10, 397 114 S570 27, 740 107" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 157 C170 87, 222 20, 397 118 S570 18, 740 113" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 161 C170 81, 222 30, 397 122 S570 9, 740 119" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 165 C170 75, 222 40, 397 126 S570 0, 740 125" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 169 C170 69, 222 50, 397 130 S570 -9, 740 131" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 173 C170 63, 222 60, 397 134 S570 -18, 740 137" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 177 C170 57, 222 70, 397 138 S570 -27, 740 143" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 181 C170 51, 222 80, 397 142 S570 -36, 740 149" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 185 C170 45, 222 90, 397 146 S570 -45, 740 155" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 189 C170 39, 222 100, 397 150 S570 -54, 740 161" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 193 C170 33, 222 110, 397 154 S570 -63, 740 167" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 197 C170 27, 222 120, 397 158 S570 -72, 740 173" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 201 C170 21, 222 130, 397 162 S570 -81, 740 179" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 205 C170 15, 222 140, 397 166 S570 -90, 740 185" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 209 C170 9, 222 150, 397 170 S570 -99, 740 191" stroke="#efc884" stroke-width="1" opacity=".72"/>
+  <path d="M0 213 C170 3, 222 160, 397 174 S570 -108, 740 197" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 217 C170 -3, 222 170, 397 178 S570 -117, 740 203" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 221 C170 -9, 222 180, 397 182 S570 -126, 740 209" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  <path d="M0 225 C170 -15, 222 190, 397 186 S570 -135, 740 215" stroke="#72c4bd" stroke-width="1" opacity=".72"/>
+  </g>
+</svg>
